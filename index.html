@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>校园通 CampusHub · 天津滨海汽车工程职业学院</title>
+<meta name="description" content="校园分享、二手市场、失物招领、社团风采——天津滨海汽车工程职业学院校园服务平台（原生 HTML + CSS + JavaScript 实现）">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<!-- ============ 顶部导航 ============ -->
+<header class="header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">校</span>
+      <span class="logo-text"><b>校园通</b><span>CAMPUS HUB</span></span>
+    </a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-btn" aria-label="打开菜单">
+      <span></span><span></span><span></span>
+    </label>
+
+    <nav class="nav">
+      <a href="index.html" class="active">首页</a>
+      <a href="#notes">校园分享</a>
+      <a href="#market">二手市场</a>
+      <a href="#clubs">社团风采</a>
+      <a href="#lost">失物招领</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn btn-ghost btn-sm" type="button">登录 / 注册</button>
+      <span class="loc-chip">
+        <img class="ico" src="img/位置图标.png" alt="">
+        天津滨海汽车工程职业学院
+      </span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ Hero 首屏 ============ -->
+  <section class="hero">
+    <div class="hero-pins"><i></i><i></i><i></i><i></i></div>
+    <div class="container hero-inner">
+      <h1>让校园生活，<em>简单一点</em></h1>
+      <p class="hero-desc">分享 · 二手 · 社团 · 失物招领，一个入口全搞定</p>
+
+      <div class="hero-search">
+        <img class="ico" src="img/搜索图标.png" alt="">
+        <input type="search" id="searchInput" placeholder="搜闲置：自行车 / 教材 / 数码">
+        <button type="button" id="searchBtn">立即搜索</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 快捷服务 ============ -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="quick-grid">
+        <a class="quick-item" href="#notes">
+          <span class="quick-ico"><img class="ico" src="img/笔记图标.png" alt=""></span>
+          <span class="quick-name">校园分享</span>
+          <span class="quick-sub">笔记与日常</span>
+        </a>
+        <a class="quick-item" href="#market">
+          <span class="quick-ico"><img class="ico" src="img/交换图标.png" alt=""></span>
+          <span class="quick-name">二手市场</span>
+          <span class="quick-sub">闲置好物</span>
+        </a>
+        <a class="quick-item" href="#clubs">
+          <span class="quick-ico"><img class="ico" src="img/人物图标.png" alt=""></span>
+          <span class="quick-name">社团风采</span>
+          <span class="quick-sub">招新与活动</span>
+        </a>
+        <a class="quick-item" href="#lost">
+          <span class="quick-ico"><img class="ico" src="img/失物图标.png" alt=""></span>
+          <span class="quick-name">失物招领</span>
+          <span class="quick-sub">拾到与寻回</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 轮播图（图片数据在 js/data.js 的 slideData 数组里，由 carousel.js 渲染） ============ -->
+  <section class="section car-section">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head-text">
+          <h2 class="sec-title">今日推荐 <small>FEATURED</small></h2>
+          <p class="sec-sub">每周更新的校园精选：社团招新、好物上新、失物招领，一张图看完重点</p>
+        </div>
+      </div>
+
+      <div class="carousel" id="carousel">
+        <div class="car-track" id="carTrack"></div>
+        <button class="car-arrow prev" id="carPrev" type="button" aria-label="上一张">‹</button>
+        <button class="car-arrow next" id="carNext" type="button" aria-label="下一张">›</button>
+        <div class="car-dots" id="carDots" role="tablist" aria-label="轮播图切换"></div>
+      </div>
+      <noscript><p class="empty-tip">轮播图由 JavaScript 渲染，请开启 JavaScript 后查看。</p></noscript>
+    </div>
+  </section>
+
+  <!-- ============ 校园分享（内容由 js/render.js 的 renderNotes 渲染） ============ -->
+  <section class="section" id="notes">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head-text">
+          <h2 class="sec-title">校园分享 <small>CAMPUS NOTES</small></h2>
+          <p class="sec-sub">同校同学的学习笔记、生活碎念与踩坑经验，都是真实分享</p>
+        </div>
+      </div>
+
+      <div class="zh-feed" id="notesFeed">
+        <span class="ticket-hole"></span>
+      </div>
+      <noscript><p class="empty-tip">分享列表由 JavaScript 渲染，请开启 JavaScript 后查看。</p></noscript>
+    </div>
+  </section>
+
+  <!-- ============ 二手市场（分类条、商品卡片均由 JS 渲染，底部表单可新增一条） ============ -->
+  <section class="section white" id="market">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head-text">
+          <h2 class="sec-title">二手市场 <small>SECOND-HAND MARKET</small></h2>
+          <p class="sec-sub">校内面交更安心 · 支持分类筛选与关键词搜索，也可以直接发布你的闲置</p>
+        </div>
+        <!-- 统计条由 JS 写入（renderGoodsStat）：共 N 条 · 在售 M 条，跟列表吃同一个数组 -->
+        <p class="goods-stat" id="goodsStat" aria-live="polite"></p>
+      </div>
+
+      <div class="cat-bar" id="catBar"></div>
+
+      <div class="goods-grid" id="goodsGrid"></div>
+
+      <!-- 发布闲置：必填项非空 + 手机号/邮箱正则校验 + 实时错误提示 -->
+      <div class="form-card" id="publish">
+        <div class="form-head">
+          <h3>发布你的闲置</h3>
+          <p>填完点“发布闲置”，新条目会立即出现在上面的列表里（演示用，只存在当前页面，刷新后恢复初始数据）。</p>
+        </div>
+
+        <form id="publishForm" novalidate>
+          <div class="form-grid">
+            <div class="field field-full" data-name="title">
+              <label for="f-title">闲置名称 <b>*</b></label>
+              <input id="f-title" name="title" type="text" maxlength="30" placeholder="例：九成新宿舍台灯，附灯泡" autocomplete="off">
+              <span class="field-err" id="err-title"></span>
+            </div>
+
+            <div class="field" data-name="price">
+              <label for="f-price">价格（元）<b>*</b></label>
+              <input id="f-price" name="price" type="text" inputmode="decimal" placeholder="例：35" autocomplete="off">
+              <span class="field-err" id="err-price"></span>
+            </div>
+
+            <div class="field" data-name="cat">
+              <label for="f-cat">分类</label>
+              <select id="f-cat" name="cat">
+                <option value="数码">数码</option>
+                <option value="图书教材">图书教材</option>
+                <option value="生活家电" selected>生活家电</option>
+                <option value="运动户外">运动户外</option>
+                <option value="乐器">乐器</option>
+              </select>
+              <span class="field-err" id="err-cat"></span>
+            </div>
+
+            <div class="field" data-name="phone">
+              <label for="f-phone">手机号 <b>*</b></label>
+              <input id="f-phone" name="phone" type="tel" maxlength="11" placeholder="11 位手机号" autocomplete="off">
+              <span class="field-err" id="err-phone"></span>
+            </div>
+
+            <div class="field" data-name="email">
+              <label for="f-email">邮箱（选填）</label>
+              <input id="f-email" name="email" type="text" placeholder="name@example.com" autocomplete="off">
+              <span class="field-err" id="err-email"></span>
+            </div>
+
+            <div class="field field-full" data-name="desc">
+              <label for="f-desc">补充描述（选填，最多 120 字）</label>
+              <textarea id="f-desc" name="desc" maxlength="200" placeholder="成色、使用时长、可议价空间……"></textarea>
+              <span class="field-err" id="err-desc"></span>
+            </div>
+          </div>
+
+          <div class="form-foot">
+            <button class="btn btn-primary" type="submit">发布闲置</button>
+            <button class="btn btn-ghost" type="reset">清空重填</button>
+            <span class="form-note">带 * 为必填；手机号需 11 位，邮箱填了就要符合格式</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 社团风采（由 renderClubs 渲染） ============ -->
+  <section class="section" id="clubs">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head-text">
+          <h2 class="sec-title">社团风采 <small>STUDENT CLUBS</small></h2>
+          <p class="sec-sub">在招社团 · 每周固定活动，零基础也能加入</p>
+        </div>
+      </div>
+
+      <div class="club-grid" id="clubGrid"></div>
+      <noscript><p class="empty-tip">社团列表由 JavaScript 渲染，请开启 JavaScript 后查看。</p></noscript>
+    </div>
+  </section>
+
+  <!-- ============ 失物招领（由 renderLost 渲染） ============ -->
+  <section class="section white" id="lost">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head-text">
+          <h2 class="sec-title">失物招领 <small>LOST &amp; FOUND</small></h2>
+          <p class="sec-sub">拾到与丢失都登记在这里 · 认领请携带学生证到招领处</p>
+        </div>
+      </div>
+
+      <div class="club-grid" id="lostGrid"></div>
+      <noscript><p class="empty-tip">失物列表由 JavaScript 渲染，请开启 JavaScript 后查看。</p></noscript>
+    </div>
+  </section>
+
+  <!-- ============ CTA 横幅 ============ -->
+  <section class="section" style="padding-bottom: 0;">
+    <div class="container">
+      <div class="card" style="background: var(--grad-deep); border: none; color: #fff; padding: 40px 44px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; box-shadow: 0 18px 40px rgba(30, 58, 138, .35);">
+        <div>
+          <h3 style="font-size: 21px; font-weight: 800; letter-spacing: 1px; margin-bottom: 6px;">想让你的校园生活被更多人看见？</h3>
+          <p style="font-size: 14px; opacity: .85;">分享日常与学习技巧、出闲置、帮同学找失物、加入心仪社团——校园社区，由你书写。</p>
+        </div>
+        <button class="btn" type="button" style="background: #fff; color: var(--primary-deep); font-weight: 700; padding: 12px 30px;">加入我们</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 页脚 ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <span class="logo-mark">校</span>
+          <span class="logo-text" style="color:#fff;"><b>校园通</b><span style="color:#94A3B8;">CAMPUS HUB</span></span>
+        </a>
+        <p>天津滨海汽车工程职业学院——分享校园日常、逛二手市场、找失物、加入社团，让校园生活更简单。</p>
+      </div>
+      <div>
+        <h5>快速入口</h5>
+        <ul class="footer-links">
+          <li><a href="#notes">校园分享</a></li>
+          <li><a href="#market">二手市场</a></li>
+          <li><a href="#clubs">社团风采</a></li>
+          <li><a href="#lost">失物招领</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>帮助中心</h5>
+        <ul class="footer-links">
+          <li><a href="#">使用指南</a></li>
+          <li><a href="#">常见问题</a></li>
+          <li><a href="#">意见反馈</a></li>
+          <li><a href="#">联系客服</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>联系我们</h5>
+        <ul class="footer-contact">
+          <li><img class="ico" src="img/电话图标.png" alt="">022-6666 8888</li>
+          <li><img class="ico" src="img/邮箱图标.png" alt="">123456789@qq.com</li>
+          <li><img class="ico" src="img/地址图标.png" alt="">天津市 · 武清区 · 兴广路</li>
+          <li><img class="ico" src="img/时间图标.png" alt="">服务时间 8:00 - 22:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 校园通 CampusHub · 天津滨海汽车工程职业学院</span>
+      <span>课程作业演示 · 仅用于教学展示</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 轻提示容器（表单提交、搜索、删除的结果都显示在这里，不使用 alert） -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/render.js"></script>
+<script src="js/carousel.js"></script>
+<script src="js/form.js"></script>
+<script src="js/nav.js"></script>
+</body>
+</html>

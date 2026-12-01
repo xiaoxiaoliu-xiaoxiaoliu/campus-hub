@@ -1,0 +1,692 @@
+:root {
+--primary: #2563EB;
+  --primary-deep: #1E40AF;
+  --sky: #0EA5E9;
+  --accent: #F59E0B;
+  --green: #10B981;
+  --red: #EF4444;
+  --bg: #F5F7FB;
+  --card: #FFFFFF;
+  --text: #1F2937;
+  --text-2: #64748B;
+  --line: #E6EAF3;
+  --radius: 14px;
+  --shadow: 0 4px 18px rgba(30, 64, 175, 0.08);
+  --shadow-lg: 0 14px 30px rgba(30, 64, 175, 0.14);
+  --grad-main: linear-gradient(135deg, #2563EB 0%, #0EA5E9 100%);
+  --grad-deep: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
+  --font: "PingFang SC", "Microsoft YaHei", "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+margin: 0; padding: 0; box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+text-decoration: none; color: inherit;
+}
+
+ul, ol {
+list-style: none;
+}
+
+img, img {
+display: block;
+}
+
+button {
+font-family: inherit;
+}
+
+.container {
+max-width: 1200px; margin: 0 auto; padding: 0 20px;
+}
+
+.card {
+background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.btn {
+display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: none;
+  border-radius: 999px;
+  padding: 9px 22px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s, background .2s;
+}
+
+.btn:active {
+transform: scale(.97);
+}
+
+.btn-primary {
+background: var(--grad-main); color: #fff; box-shadow: 0 6px 16px rgba(37, 99, 235, .3);
+}
+
+.btn-primary:hover {
+box-shadow: 0 8px 22px rgba(37, 99, 235, .42);
+}
+
+.btn-ghost {
+background: #fff; color: var(--primary); border: 1px solid var(--primary);
+}
+
+.btn-ghost:hover {
+background: #EFF6FF;
+}
+
+.btn-sm {
+padding: 6px 16px; font-size: 13px;
+}
+
+.ticket-hole {
+position: absolute;
+  top: -8px;
+  right: 26px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.section {
+padding: 52px 0 8px;
+}
+
+.section.white {
+background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+
+.sec-head {
+display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 26px;
+}
+
+.sec-title {
+display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.sec-title::before {
+content: "";
+  width: 8px;
+  height: 24px;
+  border-radius: 4px;
+  background: var(--grad-main);
+}
+
+.sec-title small {
+font-size: 13px;
+  font-weight: 400;
+  color: var(--text-2);
+  margin-left: 2px;
+  letter-spacing: 0;
+}
+
+.g1 {
+background: linear-gradient(135deg, #F59E0B, #EF4444);
+}
+
+.g2 {
+background: linear-gradient(135deg, #2563EB, #0EA5E9);
+}
+
+.g3 {
+background: linear-gradient(135deg, #10B981, #0EA5A5);
+}
+
+.g5 {
+background: linear-gradient(135deg, #0EA5E9, #6366F1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+html {
+scroll-behavior: auto;
+}
+*, *::before, *::after {
+transition: none !important; animation: none !important;
+}
+}
+
+
+/* ===== 校园通 CampusHub · 模块: header ===== */
+.header {
+position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, .94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+display: flex;
+  align-items: center;
+  gap: 28px;
+  height: 68px;
+}
+
+.logo {
+display: flex; align-items: center; gap: 10px; flex: none;
+}
+
+.logo-mark {
+width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--grad-main);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  font-weight: 800;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, .3);
+}
+
+.logo-text {
+line-height: 1.15;
+}
+
+.logo-text b {
+font-size: 19px; font-weight: 800; letter-spacing: 1px;
+}
+
+.logo-text span {
+font-size: 9px; letter-spacing: 3px; color: var(--text-2);
+}
+
+.nav {
+display: flex; gap: 24px; flex: 1;
+}
+
+.nav a {
+font-size: 15px;
+  color: var(--text-2);
+  padding: 6px 2px;
+  position: relative;
+  transition: color .2s;
+  white-space: nowrap;
+}
+
+.nav a:hover, .nav a.active {
+color: var(--primary);
+}
+
+.header-actions {
+display: flex; align-items: center; gap: 10px; flex: none;
+}
+
+.loc-chip {
+display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  color: #1E40AF;
+  font-size: 12.5px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.loc-chip img {
+width: 14px; height: 14px; flex: none;
+}
+
+.menu-toggle, .menu-btn {
+display: none;
+}
+
+
+/* ===== 校园通 CampusHub · 模块: detail ===== */
+.breadcrumb {
+padding: 20px 0 6px; font-size: 13px; color: var(--text-2);
+}
+
+.breadcrumb a {
+color: var(--primary);
+}
+
+.breadcrumb a:hover {
+text-decoration: underline;
+}
+
+.breadcrumb i {
+font-style: normal; margin: 0 8px; color: #CBD5E1;
+}
+
+.detail-wrap {
+padding: 18px 0 10px;
+}
+
+.detail-card {
+padding: 34px 38px; position: relative;
+}
+
+.detail-title {
+font-size: 26px; font-weight: 800; margin-bottom: 6px; line-height: 1.4;
+}
+
+.detail-sub {
+font-size: 14px; color: var(--text-2); margin-bottom: 18px;
+}
+
+.detail-body h3 {
+font-size: 17px;
+  font-weight: 700;
+  margin: 28px 0 14px;
+  padding-left: 12px;
+  position: relative;
+}
+
+.detail-body h3::before {
+content: "";
+  position: absolute;
+  left: 0; top: 3px; bottom: 3px;
+  width: 4px;
+  border-radius: 4px;
+  background: var(--grad-main);
+}
+
+.detail-body p {
+color: #374151; margin-bottom: 12px; font-size: 14.5px; line-height: 1.9;
+}
+
+.detail-body ul, .detail-body ol {
+margin: 0 0 14px 2px;
+}
+
+.detail-body li {
+color: #374151; font-size: 14.5px; line-height: 2; padding-left: 6px; position: relative; padding-left: 20px;
+}
+
+.detail-body li::before {
+content: "";
+  position: absolute;
+  left: 4px; top: 13px;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+  opacity: .55;
+}
+
+.info-box {
+background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  border-radius: 12px;
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #1E3A8A;
+  margin: 18px 0;
+  line-height: 1.8;
+}
+
+.info-box b {
+color: #1E40AF;
+}
+
+.warn-box {
+background: #FFF7ED;
+  border: 1px solid #FDBA74;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 13px;
+  color: #9A3412;
+  line-height: 1.8;
+}
+
+.warn-box b {
+color: #C2410C;
+}
+
+.goods-detail {
+display: grid; grid-template-columns: 1fr 1.25fr; gap: 30px;
+}
+
+.goods-main-cover {
+border-radius: 16px;
+  height: 330px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.goods-info .detail-title {
+font-size: 23px;
+}
+
+.price-line {
+display: flex; align-items: baseline; gap: 12px; margin: 8px 0 14px;
+}
+
+.price-line b {
+color: #EA580C; font-size: 30px; font-weight: 800;
+}
+
+.price-line span {
+font-size: 12px; color: var(--text-2);
+}
+
+.seller-card {
+display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 18px 0 22px;
+}
+
+.avatar {
+flex: none;
+  width: 46px; height: 46px;
+  border-radius: 50%;
+  background: var(--grad-main);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.seller-meta {
+flex: 1; min-width: 0;
+}
+
+.seller-meta b {
+font-size: 14.5px; display: block;
+}
+
+.seller-meta span {
+font-size: 12px; color: var(--text-2);
+}
+
+.goods-actions {
+display: flex; gap: 12px;
+}
+
+.goods-actions .btn {
+flex: 1;
+}
+
+.club-head {
+display: flex; align-items: center; gap: 18px; margin-bottom: 22px;
+}
+
+.club-head .avatar {
+width: 64px; height: 64px; font-size: 26px; border-radius: 18px;
+}
+
+.zh-article-title {
+font-size: 25px; font-weight: 800; line-height: 1.45; margin-bottom: 16px;
+}
+
+.zh-meta-line {
+display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--text-2);
+  padding-bottom: 18px;
+  border-bottom: 1px dashed var(--line);
+  margin-bottom: 8px;
+}
+
+.zh-meta-line .note-avatar {
+width: 38px; height: 38px; font-size: 14px;
+}
+
+.zh-meta-line b {
+color: var(--text); font-size: 14px;
+}
+
+.note-avatar {
+flex: none;
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: var(--grad-main);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* ===== 校园通 CampusHub · 模块: footer ===== */
+.footer {
+margin-top: 56px;
+  background: #0F172A;
+  color: #94A3B8;
+  font-size: 13px;
+}
+
+.footer-grid {
+display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.3fr;
+  gap: 34px;
+  padding: 48px 0 36px;
+}
+
+.footer-brand .logo {
+margin-bottom: 14px;
+}
+
+.footer-brand p {
+line-height: 1.8; max-width: 300px;
+}
+
+.footer h5 {
+color: #E2E8F0; font-size: 15px; margin-bottom: 16px; letter-spacing: 1px;
+}
+
+.footer-links li {
+margin-bottom: 10px;
+}
+
+.footer-links a {
+transition: color .2s;
+}
+
+.footer-links a:hover {
+color: #fff;
+}
+
+.footer-contact li {
+display: flex; gap: 10px; margin-bottom: 12px; align-items: flex-start;
+}
+
+.footer-contact img {
+width: 16px; height: 16px; flex: none; margin-top: 3px; color: #64748B;
+}
+
+
+/* ===== 校园通 CampusHub · 模块: responsive ===== */
+@media (max-width: 1024px) {
+.quick-grid {
+grid-template-columns: repeat(4, 1fr);
+}
+.goods-grid, .club-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+.footer-grid {
+grid-template-columns: 1fr 1fr;
+}
+.goods-detail {
+grid-template-columns: 1fr;
+}
+.nav {
+gap: 14px;
+}
+.loc-chip {
+font-size: 11.5px; padding: 6px 12px;
+}
+}
+
+@media (max-width: 768px) {
+.menu-btn {
+display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 8px 4px;
+    margin-left: auto;
+    order: 3;
+}
+.menu-btn span {
+width: 22px; height: 2px; background: var(--text); border-radius: 2px; transition: transform .25s, opacity .25s;
+}
+.header-inner {
+gap: 12px; flex-wrap: wrap;
+}
+.header-actions {
+order: 4; margin-left: auto;
+}
+.loc-chip {
+font-size: 11px; padding: 5px 10px;
+}
+.nav {
+display: none;
+    position: absolute;
+    top: 68px;
+    left: 0; right: 0;
+    background: #fff;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 20px 16px;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 14px 28px rgba(15, 23, 42, .1);
+}
+.nav a {
+display: block; padding: 12px 4px; border-bottom: 1px solid var(--line); font-size: 15px;
+}
+.nav a:last-child {
+border-bottom: none;
+}
+.menu-toggle:checked ~ .nav {
+display: flex;
+}
+.menu-toggle:checked ~ .menu-btn span:nth-child(1) {
+transform: translateY(7px) rotate(45deg);
+}
+.menu-toggle:checked ~ .menu-btn span:nth-child(2) {
+opacity: 0;
+}
+.menu-toggle:checked ~ .menu-btn span:nth-child(3) {
+transform: translateY(-7px) rotate(-45deg);
+}
+.hero {
+padding: 56px 0 84px;
+}
+.hero h1 {
+font-size: 30px; letter-spacing: 1px;
+}
+.hero-desc {
+font-size: 14px;
+}
+.quick-grid {
+grid-template-columns: repeat(2, 1fr); gap: 12px;
+}
+.quick-item {
+padding: 14px 4px 12px;
+}
+.quick-ico {
+width: 44px; height: 44px;
+}
+.quick-ico img {
+width: 22px; height: 22px;
+}
+.detail-card {
+padding: 22px 18px;
+}
+.detail-title {
+font-size: 21px;
+}
+}
+
+@media (max-width: 520px) {
+.goods-grid, .club-grid {
+grid-template-columns: 1fr 1fr; gap: 12px;
+}
+.footer-grid {
+grid-template-columns: 1fr; gap: 24px;
+}
+.goods-actions {
+flex-direction: column;
+}
+.sec-title {
+font-size: 19px;
+}
+}
+
+@media (max-width: 1024px) {
+.lost-two {
+grid-template-columns: 1fr;
+}
+.lost-cards {
+gap: 12px;
+}
+}
+
+@media (max-width: 520px) {
+.lost-cards {
+gap: 10px;
+}
+.lost-cover {
+height: 76px;
+}
+.zh-title {
+font-size: 16px;
+}
+.zh-summary {
+font-size: 13px;
+}
+.zh-article-title {
+font-size: 21px;
+}
+}
+
+.avatar-img {
+width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: inherit;
+}
+
+.zh-avatar, .note-avatar, .avatar {
+object-fit: cover;
+}
