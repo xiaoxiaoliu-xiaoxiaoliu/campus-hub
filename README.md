@@ -3,6 +3,9 @@
 天津滨海汽车工程职业学院《网页设计与制作进阶》期末大作业
 技术栈：原生 HTML + CSS + JavaScript（无框架、无第三方库）
 
+在线预览（已部署到 GitHub Pages）：https://xiaoxiaoliu-xiaoxiaoliu.github.io/campus-hub/
+仓库地址：https://github.com/xiaoxiaoliu-xiaoxiaoliu/campus-hub
+
 ## 一、项目简介
 
 面向本校学生的校园综合服务站点，把「校园分享、二手市场、社团风采、失物招领」四类高频需求整合到一个入口：
