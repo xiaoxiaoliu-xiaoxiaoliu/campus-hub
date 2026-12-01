@@ -227,7 +227,7 @@ function bindForm() {
       desc: result.values['desc'].trim(),
       cat: catSelect ? catSelect.value : '生活家电',
       seller: '我发布的',
-      sellerAvatar: 'img/人物图标.png'
+      sellerAvatar: 'img/ico-user.png'
     });
 
     // 新增后把筛选条件重置为“全部 + 无关键词”，保证新商品一定能看到

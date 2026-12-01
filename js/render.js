@@ -365,11 +365,11 @@ function addGoods(item) {
     title: item.title,
     price: item.price,
     cat: item.cat || '生活家电',
-    img: item.img || 'img/交换图标.png',
+    img: item.img || 'img/ico-exchange.png',
     bg: item.bg || 'linear-gradient(135deg, #EFF6FF, #DBEAFE)',
     desc: item.desc || '',
     seller: item.seller || '我',
-    sellerAvatar: item.sellerAvatar || 'img/人物图标.png'
+    sellerAvatar: item.sellerAvatar || 'img/ico-user.png'
   });
 
   return newId;
