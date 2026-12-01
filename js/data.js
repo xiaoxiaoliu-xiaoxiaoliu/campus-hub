@@ -9,7 +9,7 @@
    - link  ：点击整张图跳转到哪个页面
    ------------------------------------------------------------ */
 var slideData = [
-  { img: 'img/club-dance.jpg',        title: 'HIT Crew 街舞社 · 秋季招新', sub: '以舞会友，燃动校园 · 零基础也能加入', link: 'club.html' },
+  { img: 'img/club-dance.png',        title: 'HIT Crew 街舞社 · 秋季招新', sub: '以舞会友，燃动校园 · 零基础也能加入', link: 'club.html' },
   { img: 'img/bike.jpg',     title: '二手好物 · 21 速山地自行车', sub: '¥320 · 附赠车锁与尾灯，支持当面验货', link: 'goods.html' },
   { img: 'img/campus-card.jpg',        title: '失物招领 · 校园卡待认领',     sub: '第一食堂拾到 · 携带学生证到招领处领取', link: 'lost.html' },
   { img: 'img/club-volunteer.jpg', title: '青年志愿者协会',             sub: '526 名成员 · 98 小时志愿时长 · 长期招新', link: 'club.html' }
@@ -80,7 +80,7 @@ var goodsData = [
   },
   {
     id: 2, title: '高数 / 线代 / 大物教材全套', price: 45, cat: '图书教材',
-    img: 'img/textbook-used.jpg', bg: 'linear-gradient(135deg, #FEF3C7, #FDE68A)',
+    img: 'img/textbook-used.webp', bg: 'linear-gradient(135deg, #FEF3C7, #FDE68A)',
     desc: '大一大二用过的三科教材，重点章节有笔记，适合新生提前预习。',
     seller: '阿茶同学', sellerAvatar: 'img/avatar-acha.jpg',
     sold: false
@@ -136,9 +136,9 @@ var goodsCats = ['全部', '数码', '图书教材', '生活家电', '运动户�
    渲染函数：render.js → renderClubs(list)
    ------------------------------------------------------------ */
 var clubsData = [
-  { name: 'HIT Crew 街舞社',      slogan: '以舞会友，燃动校园',        members: 286, metaLabel: '舞种组', metaValue: 3,  img: 'img/club-dance.jpg',        bannerClass: 'g1', link: 'club.html' },
+  { name: 'HIT Crew 街舞社',      slogan: '以舞会友，燃动校园',        members: 286, metaLabel: '舞种组', metaValue: 3,  img: 'img/club-dance.png',        bannerClass: 'g1', link: 'club.html' },
   { name: '摄影协会',             slogan: '记录光影，定格青春',        members: 342, metaLabel: '次月拍', metaValue: 12, img: 'img/club-photography.jpg',      bannerClass: 'g2', link: 'club.html' },
-  { name: '编程协会 CodeCampus',  slogan: '用代码改变校园',            members: 218, metaLabel: '项目',   metaValue: 26, img: 'img/club-coding.jpg',      bannerClass: 'g5', link: 'club.html' },
+  { name: '编程协会 CodeCampus',  slogan: '用代码改变校园',            members: 218, metaLabel: '项目',   metaValue: 26, img: 'img/club-coding.webp',      bannerClass: 'g5', link: 'club.html' },
   { name: '青年志愿者协会',       slogan: '奉献 · 友爱 · 互助 · 进步', members: 526, metaLabel: '志愿时', metaValue: 98, img: 'img/club-volunteer.jpg', bannerClass: 'g3', link: 'club.html' }
 ];
 
@@ -160,8 +160,8 @@ var lostData = [
   { name: '蓝色保温杯',           place: '大学生活动中心', status: '待认领', img: 'img/thermos.jpg',   bannerClass: 'g2', link: 'lost.html' },
   { name: '校园卡',               place: '第一食堂',       status: '待认领', img: 'img/campus-card.jpg',   bannerClass: 'g1', link: 'lost.html' },
   { name: '黑色蓝牙耳机（单耳）', place: '教学楼 B 座',    status: '待认领', img: 'img/earbuds.jpg', bannerClass: 'g3', link: 'lost.html' },
-  { name: '灰色折叠雨伞',         place: '图书馆',         status: '待认领', img: 'img/umbrella.jpg', bannerClass: 'g5', link: 'lost.html' },
-  { name: '黑色双肩包（内有平板）', place: '教学楼 B 座',  status: '寻找中', img: 'img/backpack.jpg',   bannerClass: 'g3', link: 'lost.html' },
+  { name: '灰色折叠雨伞',         place: '图书馆',         status: '待认领', img: 'img/umbrella.webp', bannerClass: 'g5', link: 'lost.html' },
+  { name: '黑色双肩包（内有平板）', place: '教学楼 B 座',  status: '寻找中', img: 'img/backpack.webp',   bannerClass: 'g3', link: 'lost.html' },
   { name: '宿舍房卡',             place: '3 号宿舍楼',     status: '寻找中', img: 'img/dorm-key.jpg', bannerClass: 'g1', link: 'lost.html' },
   { name: '银色充电宝',           place: '东区操场',       status: '寻找中', img: 'img/powerbank.jpg',   bannerClass: 'g5', link: 'lost.html' },
   { name: '学生证',               place: '第一食堂',       status: '寻找中', img: 'img/student-card.jpg',   bannerClass: 'g2', link: 'lost.html' }
